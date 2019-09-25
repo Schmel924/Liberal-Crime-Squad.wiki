@@ -14,6 +14,7 @@ What happens:
 * xml text loaded
 * goverment initialized
 * xml populated
+
 and at last we see a comment "main game loop"
 which resolves into function call
 * title_screen::getInstance().mode_title(); 
