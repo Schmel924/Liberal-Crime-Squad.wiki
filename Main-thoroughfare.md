@@ -1,7 +1,7 @@
 It starts at _int main(int argc, char* argv[])_, which is sadly divided by function with names like main_one, main_two all the way to main_seven.
 
 What happens:
-* init_console; initscrAlt; _gamelog; title_screen, creature_pool, locations_pool _ - are those singletons?
+* init_console; initscrAlt; _gamelog; title_screen, creature_pool, locations_pool_ - are those singletons?
 * Time initialistaion (mostly for log purposes)
 * music_init, 
 * set_title
