@@ -14,8 +14,8 @@ What happens:
 * xml text loaded
 * goverment initialized
 * xml populated
-* and at last we see a comment "main game loop"
-* which resolves into function call
+and at last we see a comment "main game loop"
+which resolves into function call
 * title_screen::getInstance().mode_title(); 
 
 As i can see, some major input and output manipulation already happens here, and there are several instances of outputing text: once in title\status part of the window, and errors
